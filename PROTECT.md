@@ -38,6 +38,7 @@ The final query joins the PROTECT results with the OPTIMIZE pricing view. It kee
 * Have at least 20% break-even headroom before risking anchor-track revenue
 
 The result is an actionable shortlist of bundles that satisfy both the AOV and revenue-protection requirements.
+
 **Safest bundles** (highest break-even discount, most dead-stock-heavy):
 
 | Artist | Album | Size | Anchors | Dead | List value | Revenue at risk | Incremental upside | % Incremental | Max safe discount | Risk |
